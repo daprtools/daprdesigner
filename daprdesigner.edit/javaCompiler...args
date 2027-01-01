@@ -10,7 +10,7 @@
 #ADAPTER#ACCESS#ObeoDesigner-Community/plugins/org.eclipse.equinox.app_1.7.500.v20250629-0337.jar[+org/eclipse/equinox/app/*:~org/eclipse/equinox/internal/app/*:+org/osgi/service/application/*:?**/*]
 #ADAPTER#ACCESS#ObeoDesigner-Community/plugins/org.osgi.service.event_1.4.1.202109301733.jar[?**/*]
 #ADAPTER#ACCESS#daprdesigner/bin[+daprdesigner/*:+daprdesigner/impl/*:+daprdesigner/util/*:?**/*]
-#ADAPTER#ACCESS#daprdesigner_0.1.0.202701012053/bin[+daprdesigner/*:+daprdesigner/impl/*:+daprdesigner/util/*:?**/*]
+#ADAPTER#ACCESS#daprdesigner_0.1.0.202701012212/bin[+daprdesigner/*:+daprdesigner/impl/*:+daprdesigner/util/*:?**/*]
 #ADAPTER#ACCESS#ObeoDesigner-Community/plugins/org.eclipse.emf.ecore_2.40.0.v20250803-1633.jar[+org/eclipse/emf/ecore/*:+org/eclipse/emf/ecore/impl/*:+org/eclipse/emf/ecore/plugin/*:+org/eclipse/emf/ecore/resource/*:+org/eclipse/emf/ecore/resource/impl/*:+org/eclipse/emf/ecore/util/*:+org/eclipse/emf/ecore/xml/namespace/*:+org/eclipse/emf/ecore/xml/namespace/impl/*:+org/eclipse/emf/ecore/xml/namespace/util/*:+org/eclipse/emf/ecore/xml/type/*:+org/eclipse/emf/ecore/xml/type/impl/*:+org/eclipse/emf/ecore/xml/type/internal/*:+org/eclipse/emf/ecore/xml/type/util/*:?**/*]
 #ADAPTER#ACCESS#ObeoDesigner-Community/plugins/org.eclipse.emf.common_2.43.0.v20250629-1403.jar[+org/eclipse/emf/common/*:+org/eclipse/emf/common/archive/*:+org/eclipse/emf/common/command/*:+org/eclipse/emf/common/notify/*:+org/eclipse/emf/common/notify/impl/*:+org/eclipse/emf/common/util/*:?**/*]
 #ADAPTER#ACCESS#ObeoDesigner-Community/plugins/org.eclipse.core.resources_3.23.0.v20250729-1759.jar[?**/*]

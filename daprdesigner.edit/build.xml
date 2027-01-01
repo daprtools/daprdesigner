@@ -7,7 +7,7 @@
 	<property name="basearch" value="${arch}"/>
 	<property name="basenl" value="${nl}"/>
 	<property name="bundleId" value="daprdesigner.edit"/>
-	<property name="bundleVersion" value="1.0.0.202701012053"/>
+	<property name="bundleVersion" value="1.0.0.202701012212"/>
 	<property name="p2.publishonerror" value="false"/>
 
 	<!-- Compiler settings. -->
@@ -47,7 +47,7 @@
 			<isset property="buildTempFolder"/>
 		</condition>
 		<property name="pluginTemp" value="${basedir}"/>
-		<condition property="build.result.folder" value="${pluginTemp}/daprdesigner.edit_1.0.0.202701012053"		>
+		<condition property="build.result.folder" value="${pluginTemp}/daprdesigner.edit_1.0.0.202701012212"		>
 			<isset property="buildTempFolder"/>
 		</condition>
 		<property name="build.result.folder" value="${basedir}"/>
@@ -77,7 +77,7 @@
 		<antcall target="gather.bin.parts">
 			<param name="destination.temp.folder" value="${temp.folder}/"/>
 		</antcall>
-		<jar destfile="${plugin.destination}/daprdesigner.edit_1.0.0.202701012053.jar" basedir="${temp.folder}/daprdesigner.edit_1.0.0.202701012053" filesetmanifest="merge"/>
+		<jar destfile="${plugin.destination}/daprdesigner.edit_1.0.0.202701012212.jar" basedir="${temp.folder}/daprdesigner.edit_1.0.0.202701012212" filesetmanifest="merge"/>
 		<delete dir="${temp.folder}"/>
 	</target>
 
@@ -99,7 +99,7 @@
 			<pathelement path="../../ObeoDesigner-Community/plugins/org.eclipse.equinox.app_1.7.500.v20250629-0337.jar"/>
 			<pathelement path="../../ObeoDesigner-Community/plugins/org.osgi.service.event_1.4.1.202109301733.jar"/>
 			<pathelement path="../daprdesigner/bin"/>
-			<pathelement path="${build.result.folder}/../daprdesigner_0.1.0.202701012053/bin"/>
+			<pathelement path="${build.result.folder}/../daprdesigner_0.1.0.202701012212/bin"/>
 			<pathelement path="../../ObeoDesigner-Community/plugins/org.eclipse.emf.ecore_2.40.0.v20250803-1633.jar"/>
 			<pathelement path="../../ObeoDesigner-Community/plugins/org.eclipse.emf.common_2.43.0.v20250629-1403.jar"/>
 			<pathelement path="../../ObeoDesigner-Community/plugins/org.eclipse.core.resources_3.23.0.v20250729-1759.jar"/>
@@ -113,7 +113,7 @@
 			<pathelement path="../../ObeoDesigner-Community/plugins/org.eclipse.emf.edit_2.23.0.v20250330-0741.jar"/>
 			<pathelement path="../../ObeoDesigner-Community/plugins/org.eclipse.emf.ecore.change_2.17.0.v20240604-0832.jar"/>
 			<pathelement path="bin"/>
-			<pathelement path="${build.result.folder}/../daprdesigner.edit_1.0.0.202701012053/bin"/>
+			<pathelement path="${build.result.folder}/../daprdesigner.edit_1.0.0.202701012212/bin"/>
 		</path>
 		<!-- compile the source code -->
 		<javac destdir="${build.result.folder}/@dot" failonerror="${javacFailOnError}" verbose="${javacVerbose}" debug="${javacDebugInfo}" includeAntRuntime="no" source="${bundleJavacSource}" target="${bundleJavacTarget}"		>
@@ -159,10 +159,10 @@
 	</target>
 
 	<target name="checkCompilationResults" if="compilation.error.occured">
-		<echo file="${compilation.problem.marker}" message="daprdesigner.edit_1.0.0.202701012053${line.separator}compilation.error.occured=${compilation.error.occured}"/>
-		<eclipse.logCompileError log="${compilation.prereq.log}" bundle="daprdesigner.edit_1.0.0.202701012053">
+		<echo file="${compilation.problem.marker}" message="daprdesigner.edit_1.0.0.202701012212${line.separator}compilation.error.occured=${compilation.error.occured}"/>
+		<eclipse.logCompileError log="${compilation.prereq.log}" bundle="daprdesigner.edit_1.0.0.202701012212">
 			<include name="/home/rkvsraman/obeo-workspace/daprdesigner/compilation.problem"/>
-			<include name="${pluginTemp}/daprdesigner_0.1.0.202701012053/compilation.problem"/>
+			<include name="${pluginTemp}/daprdesigner_0.1.0.202701012212/compilation.problem"/>
 		</eclipse.logCompileError>
 	</target>
 
@@ -172,7 +172,7 @@
 	</target>
 
 	<target name="publish.bin.parts" depends="init" if="p2.publish.parts" unless="compilation.problem.marker.exists">
-		<mkdir dir="${build.result.folder}/daprdesigner.edit_1.0.0.202701012053"/>
+		<mkdir dir="${build.result.folder}/daprdesigner.edit_1.0.0.202701012212"/>
 		<copy todir="${build.result.folder}" failonerror="true" overwrite="true">
 			<fileset dir="${basedir}">
 				<include name="META-INF/MANIFEST.MF"/>
@@ -180,7 +180,7 @@
 				<include name="fragment.xml"/>
 			</fileset>
 		</copy>
-		<eclipse.versionReplacer path="${build.result.folder}" version="1.0.0.202701012053"/>
+		<eclipse.versionReplacer path="${build.result.folder}" version="1.0.0.202701012212"/>
 		<antcall target="apitools.generation">
 			<param name="projectLocation" value="${basedir}"/>
 			<param name="binary.folders" value="${build.result.folder}/@dot:/home/rkvsraman/obeo-workspace/daprdesigner.edit/bin"/>
@@ -197,13 +197,13 @@
 	</target>
 
 	<target name="gather.bin.parts" depends="init" if="destination.temp.folder">
-		<mkdir dir="${destination.temp.folder}/daprdesigner.edit_1.0.0.202701012053"/>
-		<copy todir="${destination.temp.folder}/daprdesigner.edit_1.0.0.202701012053" failonerror="true" overwrite="false">
+		<mkdir dir="${destination.temp.folder}/daprdesigner.edit_1.0.0.202701012212"/>
+		<copy todir="${destination.temp.folder}/daprdesigner.edit_1.0.0.202701012212" failonerror="true" overwrite="false">
 			<fileset dir="${build.result.folder}/@dot">
 				<include name="**"/>
 			</fileset>
 		</copy>
-		<copy todir="${destination.temp.folder}/daprdesigner.edit_1.0.0.202701012053" failonerror="true" overwrite="true">
+		<copy todir="${destination.temp.folder}/daprdesigner.edit_1.0.0.202701012212" failonerror="true" overwrite="true">
 			<fileset dir="${basedir}">
 				<include name="icons/"/>
 				<include name="META-INF/"/>
@@ -211,12 +211,12 @@
 				<include name="plugin.properties"/>
 			</fileset>
 		</copy>
-		<eclipse.versionReplacer path="${destination.temp.folder}/daprdesigner.edit_1.0.0.202701012053" version="1.0.0.202701012053"/>
+		<eclipse.versionReplacer path="${destination.temp.folder}/daprdesigner.edit_1.0.0.202701012212" version="1.0.0.202701012212"/>
 		<antcall target="apitools.generation">
 			<param name="projectLocation" value="${basedir}"/>
 			<param name="binary.folders" value="${build.result.folder}/@dot:/home/rkvsraman/obeo-workspace/daprdesigner.edit/bin"/>
 			<param name="projectName" value="${bundleId}_${bundleVersion}"/>
-			<param name="target.folder" value="${destination.temp.folder}/daprdesigner.edit_1.0.0.202701012053"/>
+			<param name="target.folder" value="${destination.temp.folder}/daprdesigner.edit_1.0.0.202701012212"/>
 		</antcall>
 	</target>
 
@@ -224,10 +224,10 @@
 	</target>
 
 	<target name="gather.sources" depends="init" if="destination.temp.folder">
-		<mkdir dir="${destination.temp.folder}/daprdesigner.edit_1.0.0.202701012053"/>
-		<copy file="${build.result.folder}/src.zip" todir="${destination.temp.folder}/daprdesigner.edit_1.0.0.202701012053" failonerror="false" overwrite="false"/>
+		<mkdir dir="${destination.temp.folder}/daprdesigner.edit_1.0.0.202701012212"/>
+		<copy file="${build.result.folder}/src.zip" todir="${destination.temp.folder}/daprdesigner.edit_1.0.0.202701012212" failonerror="false" overwrite="false"/>
 		<antcall target="copy.src.includes">
-			<param name="source.destination.folder" value="${destination.temp.folder}/daprdesigner.edit_1.0.0.202701012053"/>
+			<param name="source.destination.folder" value="${destination.temp.folder}/daprdesigner.edit_1.0.0.202701012212"/>
 		</antcall>
 	</target>
 
@@ -244,8 +244,8 @@
 	</target>
 
 	<target name="gather.logs" depends="init" if="destination.temp.folder">
-		<mkdir dir="${destination.temp.folder}/daprdesigner.edit_1.0.0.202701012053"/>
-		<copy todir="${destination.temp.folder}/daprdesigner.edit_1.0.0.202701012053" failonerror="false" overwrite="false">
+		<mkdir dir="${destination.temp.folder}/daprdesigner.edit_1.0.0.202701012212"/>
+		<copy todir="${destination.temp.folder}/daprdesigner.edit_1.0.0.202701012212" failonerror="false" overwrite="false">
 			<fileset dir="${build.result.folder}">
 				<include name="@dot${logExtension}"/>
 			</fileset>
@@ -255,8 +255,8 @@
 	<target name="clean" depends="init" description="Clean the plug-in: daprdesigner.edit of all the zips, jars and logs created.">
 		<delete dir="${build.result.folder}/@dot"/>
 		<delete file="${build.result.folder}/src.zip"/>
-		<delete file="${plugin.destination}/daprdesigner.edit_1.0.0.202701012053.jar"/>
-		<delete file="${plugin.destination}/daprdesigner.edit_1.0.0.202701012053.zip"/>
+		<delete file="${plugin.destination}/daprdesigner.edit_1.0.0.202701012212.jar"/>
+		<delete file="${plugin.destination}/daprdesigner.edit_1.0.0.202701012212.zip"/>
 		<delete dir="${temp.folder}"/>
 		<delete file="${compilation.problem.marker}" quiet="true"/>
 	</target>
@@ -282,7 +282,7 @@
 				<include name="**/*.bin${logExtension}"/>
 			</fileset>
 		</delete>
-		<zip destfile="${plugin.destination}/daprdesigner.edit_1.0.0.202701012053.zip" basedir="${temp.folder}" filesonly="true" whenempty="skip" update="false"/>
+		<zip destfile="${plugin.destination}/daprdesigner.edit_1.0.0.202701012212.zip" basedir="${temp.folder}" filesonly="true" whenempty="skip" update="false"/>
 		<delete dir="${temp.folder}"/>
 	</target>
 
