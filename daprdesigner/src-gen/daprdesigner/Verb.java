@@ -48,22 +48,22 @@ public enum Verb implements Enumerator {
 	 */
 	PATCH(2, "PATCH", "PATCH"),
 	/**
-	* The '<em><b>POST</b></em>' literal object.
-	* <!-- begin-user-doc -->
+	 * The '<em><b>POST</b></em>' literal object.
+	 * <!-- begin-user-doc -->
 	* <!-- end-user-doc -->
-	* @see #POST_VALUE
-	* @generated
-	* @ordered
-	*/
+	 * @see #POST_VALUE
+	 * @generated
+	 * @ordered
+	 */
 	POST(3, "POST", "POST"),
 	/**
-	* The '<em><b>PUT</b></em>' literal object.
-	* <!-- begin-user-doc -->
+	 * The '<em><b>PUT</b></em>' literal object.
+	 * <!-- begin-user-doc -->
 	* <!-- end-user-doc -->
-	* @see #PUT_VALUE
-	* @generated
-	* @ordered
-	*/
+	 * @see #PUT_VALUE
+	 * @generated
+	 * @ordered
+	 */
 	PUT(4, "PUT", "PUT");
 
 	/**

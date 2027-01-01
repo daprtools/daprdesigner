@@ -28,13 +28,13 @@ public enum NodeBlockType implements Enumerator {
 	 */
 	ACTOR(0, "ACTOR", "ACTOR"),
 	/**
-	* The '<em><b>APP</b></em>' literal object.
-	* <!-- begin-user-doc -->
+	 * The '<em><b>APP</b></em>' literal object.
+	 * <!-- begin-user-doc -->
 	* <!-- end-user-doc -->
-	* @see #APP_VALUE
-	* @generated
-	* @ordered
-	*/
+	 * @see #APP_VALUE
+	 * @generated
+	 * @ordered
+	 */
 	APP(1, "APP", "APP"),
 
 	/**
@@ -66,103 +66,103 @@ public enum NodeBlockType implements Enumerator {
 	 */
 	CONVERSATION(4, "CONVERSATION", "CONVERSATION"),
 	/**
-	* The '<em><b>CRYPTOGRAPHY</b></em>' literal object.
-	* <!-- begin-user-doc -->
+	 * The '<em><b>CRYPTOGRAPHY</b></em>' literal object.
+	 * <!-- begin-user-doc -->
 	* <!-- end-user-doc -->
-	* @see #CRYPTOGRAPHY_VALUE
-	* @generated
-	* @ordered
-	*/
+	 * @see #CRYPTOGRAPHY_VALUE
+	 * @generated
+	 * @ordered
+	 */
 	CRYPTOGRAPHY(5, "CRYPTOGRAPHY", "CRYPTOGRAPHY"),
 	/**
-	* The '<em><b>DISTRIBUTEDLOCK</b></em>' literal object.
-	* <!-- begin-user-doc -->
+	 * The '<em><b>DISTRIBUTEDLOCK</b></em>' literal object.
+	 * <!-- begin-user-doc -->
 	* <!-- end-user-doc -->
-	* @see #DISTRIBUTEDLOCK_VALUE
-	* @generated
-	* @ordered
-	*/
+	 * @see #DISTRIBUTEDLOCK_VALUE
+	 * @generated
+	 * @ordered
+	 */
 	DISTRIBUTEDLOCK(6, "DISTRIBUTEDLOCK", "DISTRIBUTEDLOCK"),
 	/**
-	* The '<em><b>HTTPENDPOINT</b></em>' literal object.
-	* <!-- begin-user-doc -->
+	 * The '<em><b>HTTPENDPOINT</b></em>' literal object.
+	 * <!-- begin-user-doc -->
 	* <!-- end-user-doc -->
-	* @see #HTTPENDPOINT_VALUE
-	* @generated
-	* @ordered
-	*/
+	 * @see #HTTPENDPOINT_VALUE
+	 * @generated
+	 * @ordered
+	 */
 	HTTPENDPOINT(7, "HTTPENDPOINT", "HTTPENDPOINT"),
 	/**
-	* The '<em><b>JOBS</b></em>' literal object.
-	* <!-- begin-user-doc -->
+	 * The '<em><b>JOBS</b></em>' literal object.
+	 * <!-- begin-user-doc -->
 	* <!-- end-user-doc -->
-	* @see #JOBS_VALUE
-	* @generated
-	* @ordered
-	*/
+	 * @see #JOBS_VALUE
+	 * @generated
+	 * @ordered
+	 */
 	JOBS(8, "JOBS", "JOBS"),
 	/**
-	* The '<em><b>MIDDLEWARE</b></em>' literal object.
-	* <!-- begin-user-doc -->
+	 * The '<em><b>MIDDLEWARE</b></em>' literal object.
+	 * <!-- begin-user-doc -->
 	* <!-- end-user-doc -->
-	* @see #MIDDLEWARE_VALUE
-	* @generated
-	* @ordered
-	*/
+	 * @see #MIDDLEWARE_VALUE
+	 * @generated
+	 * @ordered
+	 */
 	MIDDLEWARE(9, "MIDDLEWARE", "MIDDLEWARE"),
 	/**
-	* The '<em><b>PUBSUB</b></em>' literal object.
-	* <!-- begin-user-doc -->
+	 * The '<em><b>PUBSUB</b></em>' literal object.
+	 * <!-- begin-user-doc -->
 	* <!-- end-user-doc -->
-	* @see #PUBSUB_VALUE
-	* @generated
-	* @ordered
-	*/
+	 * @see #PUBSUB_VALUE
+	 * @generated
+	 * @ordered
+	 */
 	PUBSUB(10, "PUBSUB", "PUBSUB"),
 	/**
-	* The '<em><b>RESILIENCY</b></em>' literal object.
-	* <!-- begin-user-doc -->
+	 * The '<em><b>RESILIENCY</b></em>' literal object.
+	 * <!-- begin-user-doc -->
 	* <!-- end-user-doc -->
-	* @see #RESILIENCY_VALUE
-	* @generated
-	* @ordered
-	*/
+	 * @see #RESILIENCY_VALUE
+	 * @generated
+	 * @ordered
+	 */
 	RESILIENCY(11, "RESILIENCY", "RESILIENCY"),
 	/**
-	* The '<em><b>SECRETSTORE</b></em>' literal object.
-	* <!-- begin-user-doc -->
+	 * The '<em><b>SECRETSTORE</b></em>' literal object.
+	 * <!-- begin-user-doc -->
 	* <!-- end-user-doc -->
-	* @see #SECRETSTORE_VALUE
-	* @generated
-	* @ordered
-	*/
+	 * @see #SECRETSTORE_VALUE
+	 * @generated
+	 * @ordered
+	 */
 	SECRETSTORE(12, "SECRETSTORE", "SECRETSTORE"),
 	/**
-	* The '<em><b>STATESTORE</b></em>' literal object.
-	* <!-- begin-user-doc -->
+	 * The '<em><b>STATESTORE</b></em>' literal object.
+	 * <!-- begin-user-doc -->
 	* <!-- end-user-doc -->
-	* @see #STATESTORE_VALUE
-	* @generated
-	* @ordered
-	*/
+	 * @see #STATESTORE_VALUE
+	 * @generated
+	 * @ordered
+	 */
 	STATESTORE(13, "STATESTORE", "STATESTORE"),
 	/**
-	* The '<em><b>SUBSCRIPTION</b></em>' literal object.
-	* <!-- begin-user-doc -->
+	 * The '<em><b>SUBSCRIPTION</b></em>' literal object.
+	 * <!-- begin-user-doc -->
 	* <!-- end-user-doc -->
-	* @see #SUBSCRIPTION_VALUE
-	* @generated
-	* @ordered
-	*/
+	 * @see #SUBSCRIPTION_VALUE
+	 * @generated
+	 * @ordered
+	 */
 	SUBSCRIPTION(14, "SUBSCRIPTION", "SUBSCRIPTION"),
 	/**
-	* The '<em><b>WORKFLOW</b></em>' literal object.
-	* <!-- begin-user-doc -->
+	 * The '<em><b>WORKFLOW</b></em>' literal object.
+	 * <!-- begin-user-doc -->
 	* <!-- end-user-doc -->
-	* @see #WORKFLOW_VALUE
-	* @generated
-	* @ordered
-	*/
+	 * @see #WORKFLOW_VALUE
+	 * @generated
+	 * @ordered
+	 */
 	WORKFLOW(15, "WORKFLOW", "WORKFLOW");
 
 	/**

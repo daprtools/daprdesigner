@@ -28,13 +28,13 @@ public enum ResiliencyTargetType implements Enumerator {
 	 */
 	ACTOR(0, "ACTOR", "ACTOR"),
 	/**
-	* The '<em><b>APP</b></em>' literal object.
-	* <!-- begin-user-doc -->
+	 * The '<em><b>APP</b></em>' literal object.
+	 * <!-- begin-user-doc -->
 	* <!-- end-user-doc -->
-	* @see #APP_VALUE
-	* @generated
-	* @ordered
-	*/
+	 * @see #APP_VALUE
+	 * @generated
+	 * @ordered
+	 */
 	APP(1, "APP", "APP"),
 
 	/**

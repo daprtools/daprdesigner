@@ -28,13 +28,13 @@ public enum APIType implements Enumerator {
 	 */
 	ACTORS(0, "ACTORS", "ACTORS"),
 	/**
-	* The '<em><b>BINDINGS</b></em>' literal object.
-	* <!-- begin-user-doc -->
+	 * The '<em><b>BINDINGS</b></em>' literal object.
+	 * <!-- begin-user-doc -->
 	* <!-- end-user-doc -->
-	* @see #BINDINGS_VALUE
-	* @generated
-	* @ordered
-	*/
+	 * @see #BINDINGS_VALUE
+	 * @generated
+	 * @ordered
+	 */
 	BINDINGS(1, "BINDINGS", "BINDINGS"),
 
 	/**
@@ -67,49 +67,49 @@ public enum APIType implements Enumerator {
 	 */
 	HEALTHZ(4, "HEALTHZ", "HEALTHZ"),
 	/**
-	* The '<em><b>INVOKE</b></em>' literal object.
-	* <!-- begin-user-doc -->
+	 * The '<em><b>INVOKE</b></em>' literal object.
+	 * <!-- begin-user-doc -->
 	* <!-- end-user-doc -->
-	* @see #INVOKE_VALUE
-	* @generated
-	* @ordered
-	*/
+	 * @see #INVOKE_VALUE
+	 * @generated
+	 * @ordered
+	 */
 	INVOKE(5, "INVOKE", "INVOKE"),
 	/**
-	* The '<em><b>LOCK</b></em>' literal object.
-	* <!-- begin-user-doc -->
+	 * The '<em><b>LOCK</b></em>' literal object.
+	 * <!-- begin-user-doc -->
 	* <!-- end-user-doc -->
-	* @see #LOCK_VALUE
-	* @generated
-	* @ordered
-	*/
+	 * @see #LOCK_VALUE
+	 * @generated
+	 * @ordered
+	 */
 	LOCK(6, "LOCK", "LOCK"),
 	/**
-	* The '<em><b>METADATA</b></em>' literal object.
-	* <!-- begin-user-doc -->
+	 * The '<em><b>METADATA</b></em>' literal object.
+	 * <!-- begin-user-doc -->
 	* <!-- end-user-doc -->
-	* @see #METADATA_VALUE
-	* @generated
-	* @ordered
-	*/
+	 * @see #METADATA_VALUE
+	 * @generated
+	 * @ordered
+	 */
 	METADATA(7, "METADATA", "METADATA"),
 	/**
-	* The '<em><b>PUBLISH</b></em>' literal object.
-	* <!-- begin-user-doc -->
+	 * The '<em><b>PUBLISH</b></em>' literal object.
+	 * <!-- begin-user-doc -->
 	* <!-- end-user-doc -->
-	* @see #PUBLISH_VALUE
-	* @generated
-	* @ordered
-	*/
+	 * @see #PUBLISH_VALUE
+	 * @generated
+	 * @ordered
+	 */
 	PUBLISH(8, "PUBLISH", "PUBLISH"),
 	/**
-	* The '<em><b>SECRETS</b></em>' literal object.
-	* <!-- begin-user-doc -->
+	 * The '<em><b>SECRETS</b></em>' literal object.
+	 * <!-- begin-user-doc -->
 	* <!-- end-user-doc -->
-	* @see #SECRETS_VALUE
-	* @generated
-	* @ordered
-	*/
+	 * @see #SECRETS_VALUE
+	 * @generated
+	 * @ordered
+	 */
 	SECRETS(9, "SECRETS", "SECRETS"),
 
 	/**
@@ -122,40 +122,40 @@ public enum APIType implements Enumerator {
 	 */
 	SHUTDOWN(10, "SHUTDOWN", "SHUTDOWN"),
 	/**
-	* The '<em><b>STATE</b></em>' literal object.
-	* <!-- begin-user-doc -->
+	 * The '<em><b>STATE</b></em>' literal object.
+	 * <!-- begin-user-doc -->
 	* <!-- end-user-doc -->
-	* @see #STATE_VALUE
-	* @generated
-	* @ordered
-	*/
+	 * @see #STATE_VALUE
+	 * @generated
+	 * @ordered
+	 */
 	STATE(11, "STATE", "STATE"),
 	/**
-	* The '<em><b>SUBSCRIBE</b></em>' literal object.
-	* <!-- begin-user-doc -->
+	 * The '<em><b>SUBSCRIBE</b></em>' literal object.
+	 * <!-- begin-user-doc -->
 	* <!-- end-user-doc -->
-	* @see #SUBSCRIBE_VALUE
-	* @generated
-	* @ordered
-	*/
+	 * @see #SUBSCRIBE_VALUE
+	 * @generated
+	 * @ordered
+	 */
 	SUBSCRIBE(12, "SUBSCRIBE", "SUBSCRIBE"),
 	/**
-	* The '<em><b>UNLOCK</b></em>' literal object.
-	* <!-- begin-user-doc -->
+	 * The '<em><b>UNLOCK</b></em>' literal object.
+	 * <!-- begin-user-doc -->
 	* <!-- end-user-doc -->
-	* @see #UNLOCK_VALUE
-	* @generated
-	* @ordered
-	*/
+	 * @see #UNLOCK_VALUE
+	 * @generated
+	 * @ordered
+	 */
 	UNLOCK(13, "UNLOCK", "UNLOCK"),
 	/**
-	* The '<em><b>WORKFLOWS</b></em>' literal object.
-	* <!-- begin-user-doc -->
+	 * The '<em><b>WORKFLOWS</b></em>' literal object.
+	 * <!-- begin-user-doc -->
 	* <!-- end-user-doc -->
-	* @see #WORKFLOWS_VALUE
-	* @generated
-	* @ordered
-	*/
+	 * @see #WORKFLOWS_VALUE
+	 * @generated
+	 * @ordered
+	 */
 	WORKFLOWS(14, "WORKFLOWS", "WORKFLOWS");
 
 	/**

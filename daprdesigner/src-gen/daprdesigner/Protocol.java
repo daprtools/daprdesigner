@@ -28,13 +28,13 @@ public enum Protocol implements Enumerator {
 	 */
 	GRPC(0, "GRPC", "GRPC"),
 	/**
-	* The '<em><b>HTTP</b></em>' literal object.
-	* <!-- begin-user-doc -->
+	 * The '<em><b>HTTP</b></em>' literal object.
+	 * <!-- begin-user-doc -->
 	* <!-- end-user-doc -->
-	* @see #HTTP_VALUE
-	* @generated
-	* @ordered
-	*/
+	 * @see #HTTP_VALUE
+	 * @generated
+	 * @ordered
+	 */
 	HTTP(1, "HTTP", "HTTP");
 
 	/**

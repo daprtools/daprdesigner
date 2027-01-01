@@ -8,7 +8,7 @@ Bundle-ClassPath: .
 Bundle-Activator: daprdesigner.provider.DaprdesignerEditPlugin$Implementation
 Bundle-Vendor: %providerName
 Bundle-Localization: plugin
-Bundle-RequiredExecutionEnvironment: JavaSE-17
+Bundle-RequiredExecutionEnvironment: J2SE-1.5
 Export-Package: daprdesigner.provider
 Require-Bundle: org.eclipse.core.runtime,
  daprdesigner;visibility:=reexport,

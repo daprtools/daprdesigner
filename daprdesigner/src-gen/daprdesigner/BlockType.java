@@ -28,13 +28,13 @@ public enum BlockType implements Enumerator {
 	 */
 	ACTORS(0, "ACTORS", "ACTORS"),
 	/**
-	* The '<em><b>BINDINGS</b></em>' literal object.
-	* <!-- begin-user-doc -->
+	 * The '<em><b>BINDINGS</b></em>' literal object.
+	 * <!-- begin-user-doc -->
 	* <!-- end-user-doc -->
-	* @see #BINDINGS_VALUE
-	* @generated
-	* @ordered
-	*/
+	 * @see #BINDINGS_VALUE
+	 * @generated
+	 * @ordered
+	 */
 	BINDINGS(1, "BINDINGS", "BINDINGS"),
 
 	/**
@@ -66,94 +66,94 @@ public enum BlockType implements Enumerator {
 	 */
 	CONVERSATION(4, "CONVERSATION", "CONVERSATION"),
 	/**
-	* The '<em><b>CRYPTOGRAPHY</b></em>' literal object.
-	* <!-- begin-user-doc -->
+	 * The '<em><b>CRYPTOGRAPHY</b></em>' literal object.
+	 * <!-- begin-user-doc -->
 	* <!-- end-user-doc -->
-	* @see #CRYPTOGRAPHY_VALUE
-	* @generated
-	* @ordered
-	*/
+	 * @see #CRYPTOGRAPHY_VALUE
+	 * @generated
+	 * @ordered
+	 */
 	CRYPTOGRAPHY(5, "CRYPTOGRAPHY", "CRYPTOGRAPHY"),
 	/**
-	* The '<em><b>DISTRIBUTEDLOCK</b></em>' literal object.
-	* <!-- begin-user-doc -->
+	 * The '<em><b>DISTRIBUTEDLOCK</b></em>' literal object.
+	 * <!-- begin-user-doc -->
 	* <!-- end-user-doc -->
-	* @see #DISTRIBUTEDLOCK_VALUE
-	* @generated
-	* @ordered
-	*/
+	 * @see #DISTRIBUTEDLOCK_VALUE
+	 * @generated
+	 * @ordered
+	 */
 	DISTRIBUTEDLOCK(6, "DISTRIBUTEDLOCK", "DISTRIBUTEDLOCK"),
 	/**
-	* The '<em><b>ENVIRONMENT</b></em>' literal object.
-	* <!-- begin-user-doc -->
+	 * The '<em><b>ENVIRONMENT</b></em>' literal object.
+	 * <!-- begin-user-doc -->
 	* <!-- end-user-doc -->
-	* @see #ENVIRONMENT_VALUE
-	* @generated
-	* @ordered
-	*/
+	 * @see #ENVIRONMENT_VALUE
+	 * @generated
+	 * @ordered
+	 */
 	ENVIRONMENT(7, "ENVIRONMENT", "ENVIRONMENT"),
 	/**
-	* The '<em><b>JOBS</b></em>' literal object.
-	* <!-- begin-user-doc -->
+	 * The '<em><b>JOBS</b></em>' literal object.
+	 * <!-- begin-user-doc -->
 	* <!-- end-user-doc -->
-	* @see #JOBS_VALUE
-	* @generated
-	* @ordered
-	*/
+	 * @see #JOBS_VALUE
+	 * @generated
+	 * @ordered
+	 */
 	JOBS(8, "JOBS", "JOBS"),
 	/**
-	* The '<em><b>MICROSERVICES</b></em>' literal object.
-	* <!-- begin-user-doc -->
+	 * The '<em><b>MICROSERVICES</b></em>' literal object.
+	 * <!-- begin-user-doc -->
 	* <!-- end-user-doc -->
-	* @see #MICROSERVICES_VALUE
-	* @generated
-	* @ordered
-	*/
+	 * @see #MICROSERVICES_VALUE
+	 * @generated
+	 * @ordered
+	 */
 	MICROSERVICES(9, "MICROSERVICES", "MICROSERVICES"),
 	/**
-	* The '<em><b>MIDDLEWARE</b></em>' literal object.
-	* <!-- begin-user-doc -->
+	 * The '<em><b>MIDDLEWARE</b></em>' literal object.
+	 * <!-- begin-user-doc -->
 	* <!-- end-user-doc -->
-	* @see #MIDDLEWARE_VALUE
-	* @generated
-	* @ordered
-	*/
+	 * @see #MIDDLEWARE_VALUE
+	 * @generated
+	 * @ordered
+	 */
 	MIDDLEWARE(10, "MIDDLEWARE", "MIDDLEWARE"),
 	/**
-	* The '<em><b>PUBSUB</b></em>' literal object.
-	* <!-- begin-user-doc -->
+	 * The '<em><b>PUBSUB</b></em>' literal object.
+	 * <!-- begin-user-doc -->
 	* <!-- end-user-doc -->
-	* @see #PUBSUB_VALUE
-	* @generated
-	* @ordered
-	*/
+	 * @see #PUBSUB_VALUE
+	 * @generated
+	 * @ordered
+	 */
 	PUBSUB(11, "PUBSUB", "PUBSUB"),
 	/**
-	* The '<em><b>SECRETSTORE</b></em>' literal object.
-	* <!-- begin-user-doc -->
+	 * The '<em><b>SECRETSTORE</b></em>' literal object.
+	 * <!-- begin-user-doc -->
 	* <!-- end-user-doc -->
-	* @see #SECRETSTORE_VALUE
-	* @generated
-	* @ordered
-	*/
+	 * @see #SECRETSTORE_VALUE
+	 * @generated
+	 * @ordered
+	 */
 	SECRETSTORE(12, "SECRETSTORE", "SECRETSTORE"),
 	/**
-	* The '<em><b>STATESTORE</b></em>' literal object.
-	* <!-- begin-user-doc -->
+	 * The '<em><b>STATESTORE</b></em>' literal object.
+	 * <!-- begin-user-doc -->
 	* <!-- end-user-doc -->
-	* @see #STATESTORE_VALUE
-	* @generated
-	* @ordered
-	*/
+	 * @see #STATESTORE_VALUE
+	 * @generated
+	 * @ordered
+	 */
 	STATESTORE(13, "STATESTORE", "STATESTORE"),
 	/**
-	* The '<em><b>WORKFLOW</b></em>' literal object.
-	* <!-- begin-user-doc -->
+	 * The '<em><b>WORKFLOW</b></em>' literal object.
+	 * <!-- begin-user-doc -->
 	* <!-- end-user-doc -->
-	* @see #WORKFLOW_VALUE
-	* @generated
-	* @ordered
-	*/
+	 * @see #WORKFLOW_VALUE
+	 * @generated
+	 * @ordered
+	 */
 	WORKFLOW(14, "WORKFLOW", "WORKFLOW");
 
 	/**

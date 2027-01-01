@@ -231,7 +231,7 @@ public class BlockItemProvider extends ItemProviderAdapter implements IEditingDo
 		case MIDDLEWARE:
 			return overlayImage(object, getResourceLocator().getImage("full/obj16/Middleware"));
 		case CONVERSATION:
-			return overlayImage(object, getResourceLocator().getImage("full/obj16/Conversation"));	
+			return overlayImage(object, getResourceLocator().getImage("full/obj16/Conversation"));
 
 		}
 
@@ -256,10 +256,10 @@ public class BlockItemProvider extends ItemProviderAdapter implements IEditingDo
 	 */
 	@Override
 	public String getText(Object object) {
-		Block b = (Block)object;
+		Block b = (Block) object;
 		String label = b.getName();
 		return label == null || label.length() == 0 ? getString("_UI_Block_type")
-				: b.getBlockType().toString() + " " + label  ;
+				: b.getBlockType().toString() + " " + label;
 	}
 
 	/**

@@ -158,7 +158,7 @@ public class NodeBlocksItemProvider extends DaprNodeItemProvider {
 		case MIDDLEWARE:
 			return overlayImage(object, getResourceLocator().getImage("full/obj16/Middleware"));
 		case CONVERSATION:
-			return overlayImage(object, getResourceLocator().getImage("full/obj16/Conversation"));	
+			return overlayImage(object, getResourceLocator().getImage("full/obj16/Conversation"));
 
 		}
 		return overlayImage(object, getResourceLocator().getImage("full/obj16/NodeBlocks"));
@@ -182,10 +182,9 @@ public class NodeBlocksItemProvider extends DaprNodeItemProvider {
 	 */
 	@Override
 	public String getText(Object object) {
-		NodeBlocks nb  = (NodeBlocks)object;
+		NodeBlocks nb = (NodeBlocks) object;
 		String label = nb.getName();
-		return label == null || label.length() == 0 ? getString("_UI_NodeBlocks_type")
-				: label;
+		return label == null || label.length() == 0 ? getString("_UI_NodeBlocks_type") : label;
 	}
 
 	/**

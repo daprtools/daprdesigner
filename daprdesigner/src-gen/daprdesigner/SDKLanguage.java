@@ -28,13 +28,13 @@ public enum SDKLanguage implements Enumerator {
 	 */
 	CSHARP(0, "CSHARP", "CSHARP"),
 	/**
-	* The '<em><b>JAVA</b></em>' literal object.
-	* <!-- begin-user-doc -->
+	 * The '<em><b>JAVA</b></em>' literal object.
+	 * <!-- begin-user-doc -->
 	* <!-- end-user-doc -->
-	* @see #JAVA_VALUE
-	* @generated
-	* @ordered
-	*/
+	 * @see #JAVA_VALUE
+	 * @generated
+	 * @ordered
+	 */
 	JAVA(1, "JAVA", "JAVA"),
 
 	/**
@@ -47,13 +47,13 @@ public enum SDKLanguage implements Enumerator {
 	 */
 	NODE(2, "NODE", "NODE"),
 	/**
-	* The '<em><b>PYTHON</b></em>' literal object.
-	* <!-- begin-user-doc -->
+	 * The '<em><b>PYTHON</b></em>' literal object.
+	 * <!-- begin-user-doc -->
 	* <!-- end-user-doc -->
-	* @see #PYTHON_VALUE
-	* @generated
-	* @ordered
-	*/
+	 * @see #PYTHON_VALUE
+	 * @generated
+	 * @ordered
+	 */
 	PYTHON(3, "PYTHON", "PYTHON"),
 
 	/**
